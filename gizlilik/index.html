@@ -17,13 +17,13 @@
 <nav class="lang"><strong>Türkçe</strong> · <a href="../privacy/" hreflang="en">English</a> · <a href="../">Destek</a></nav>
 
 <h1>Gizlilik Politikası</h1>
-<p class="meta">KVKK Aydınlatma Metni dahildir · Yürürlük tarihi: 23 Kasım 2026 (sürüm 1.4)</p>
+<p class="meta">KVKK Aydınlatma Metni dahildir · Yürürlük tarihi: 18 Aralık 2026 (sürüm 1.5)</p>
 
 <div class="summary">
   <strong>Kısaca</strong>
   <ul>
     <li>Üyelik yok. Adını, telefonunu veya konumunu <strong>istemiyoruz</strong>. Kendi Kartın için bir fotoğraf seçersen o fotoğraf yalnızca <strong>cihazında</strong> işlenir ve saklanır; bize gönderilmez. E-posta adresin yalnızca geri bildirim formuna kendi isteğinle yazarsan alınır.</li>
-    <li>Kariyerin <strong>cihazında</strong> (iCloud açıksa kendi iCloud hesabında da) saklanır. Online özellikler (dostluk maçları, Dünya İlk 100, Haftalık Etkinlik) için oyun <strong>anonim bir online hesap</strong> açar ve kulübünün bir kopyasını (ad, arma, güç, ilk 11) ve online sonuçlarını <strong>AB'deki (Frankfurt)</strong> sunucumuzda tutar.</li>
+    <li>Kariyerin <strong>cihazında</strong> (iCloud ya da Google yedeği açıksa kendi hesabında da) saklanır. Online özellikler (dostluk maçları, Dünya İlk 100, Haftalık Etkinlik) için oyun <strong>anonim bir online hesap</strong> açar ve kulübünün bir kopyasını (ad, arma, güç, ilk 11) ve online sonuçlarını <strong>AB'deki (Frankfurt)</strong> sunucumuzda tutar.</li>
     <li>Reklam yok, uygulamalar arası <strong>takip yok</strong>, verilerini <strong>asla satmayız</strong>.</li>
     <li>Online hesabını ve sunucudaki tüm verisini istediğin an silebilirsin: <em>Profil → Online verilerimi sil</em>.</li>
   </ul>
@@ -73,7 +73,19 @@
 <p>Ödemeyi Apple işler; kart veya ödeme bilgilerini hiçbir zaman görmeyiz. Satın almaları doğrulamak, teslim etmek ve geri yüklemek için satın alma altyapı sağlayıcımız <strong>RevenueCat, Inc.</strong> (ABD) bir kullanıcı kimliği, satın alma kayıtları (Apple makbuzu, ürün, tarih, işlem bilgileri) ve teknik bilgiler (cihaz türü, işletim sistemi sürümü, dil/bölge ve para birimi) işler. Kullanıcı kimliği önce RevenueCat'in ürettiği rastgele bir kimliktir; online hesabın açılınca Oyun, satın almaların hesabına ulaşması ve destek taleplerinde bulunabilmesi için bunu <strong>anonim online hesap kimliğine</strong> bağlar ve RevenueCat'e görünen ad olarak <strong>kulüp adını</strong> iletir (kulüp adın zaten sıralamalarda herkese açıktır). Etkinlik Hakkı'nı vermeden önce sunucumuz işlemi ayrıca Apple'a (App Store Server API) doğrulatır.</p>
 
 <h3>2.5 Toplamadığımız veriler</h3>
-<p>Ad, telefon, adres, konum, rehber, fotoğraf (Kendi Kartın fotoğrafı yalnızca cihazında kalır, bkz. 2.1), mikrofon, kamera, sağlık verisi ve reklam kimliği (IDFA). Oyunda reklam ve reklam takibi yoktur; Uygulama Takip Şeffaflığı izni istenmez. Üçüncü taraf analiz (analytics) SDK'sı kullanmayız; kullanım olaylarını kendi sunucumuzda tutarız (bkz. 2.2).</p>
+<p>Ad, telefon, adres, konum, rehber, fotoğraf (Kendi Kartın fotoğrafı yalnızca cihazında kalır, bkz. 2.1), mikrofon, kamera, sağlık verisi ve reklam kimliği (iPhone'da IDFA, Android'de reklam kimliği). Oyunda reklam ve reklam takibi yoktur; Uygulama Takip Şeffaflığı izni istenmez, Android'de reklam kimliği izni yoktur. Üçüncü taraf analiz (analytics) SDK'sı kullanmayız; kullanım olaylarını kendi sunucumuzda tutarız (bkz. 2.2).</p>
+
+<h3>2.6 Android sürümü</h3>
+<p>Android sürümü aynı anonim online hesabı ve 2.2–2.4'teki verileri kullanır; şu farklarla:</p>
+<ul>
+  <li><strong>Ödemeler:</strong> ödemeyi <strong>Google Play</strong> işler; kart veya ödeme bilgilerini hiçbir zaman görmeyiz. RevenueCat, 2.4'teki bilgileri Apple makbuzu yerine Google Play satın alma kaydıyla (sipariş numarası, satın alma belirteci, ürün, tarih) işler. İade edilen satın almaları geri alabilmek için sunucumuz Google Play'in iptal edilen satın almalar listesini (Google Play Developer API) düzenli olarak sorgular ve sipariş numaralarını satın almalarınla eşleştirir.</li>
+  <li><strong>Bildirimler:</strong> Google'ın <strong>Firebase Cloud Messaging (FCM)</strong> hizmetiyle gönderilir. Bildirimlere izin verirsen Google'ın ürettiği bildirim belirteci, platform ve dil 2.2'deki amaçlarla sunucumuzda tutulur. Firebase'in analiz özelliği kapalıdır.</li>
+  <li><strong>Kullanım olayları:</strong> Android sürümü kullanım olayı göndermez.</li>
+  <li><strong>Google yedeği:</strong> telefonunda Google yedeklemesi açıksa oyun ilerlemen ve ayarların, Android'in Otomatik Yedekleme özelliğiyle Google hesabının <strong>özel yedek alanına</strong> şifreli olarak yedeklenir; oyunu yeniden yüklediğinde ya da yeni telefona geçtiğinde geri gelebilir. Bu yedeği göremeyiz ve okuyamayız. Kendi Kartın fotoğrafı ve bildirim belirteci yedeğe girmez. Yedeği telefonunun <em>Ayarlar → Google → Yedekleme</em> bölümünden yönetebilirsin.</li>
+  <li><strong>Kendi Kartın:</strong> fotoğrafı Android'in fotoğraf seçicisiyle sen seçersin; Oyun galeri izni istemez. Fotoğraf yalnızca senin kaydırıp yakınlaştırmanla kırpılır, arka planı kaldırılmaz; yalnızca cihazında saklanır ve hiçbir yere gönderilmez.</li>
+  <li><strong>Güvenilir saat:</strong> cihaz saatini değiştirerek yapılan hileleri önlemek için Oyun güncel saati Google Play hizmetlerinin saat hizmetinden (TrustedTime) alır; bunun için hesabına bağlı veri gönderilmez.</li>
+  <li><strong>Çökme bilgileri:</strong> Android, uygulamanın kapanma nedenlerini cihazında tutar; Oyun bunları yalnızca cihazında okur, bize göndermez. Telefonunda tanılama verisi paylaşımı açıksa Google, çökme istatistiklerini kendi politikası kapsamında bize toplu olarak gösterir.</li>
+</ul>
 
 <h2 id="3">3. İşleme amaçları ve hukuki sebepler</h2>
 <table>
@@ -93,6 +105,7 @@
   <li><strong>RevenueCat, Inc.</strong> — satın alma altyapısı; veriler ABD'de saklanır.</li>
   <li><strong>Resend</strong> — geri bildirim ve şikâyet e-postalarını bize iletir; ABD.</li>
   <li><strong>Apple</strong> — ödeme, App Store Server API ve bildirimler (APNs); <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Gizlilik Politikası</a> kapsamında.</li>
+  <li><strong>Google</strong> — Android'de ödeme (Google Play), iade kontrolü (Google Play Developer API), bildirimler (Firebase Cloud Messaging), güvenilir saat ve Otomatik Yedekleme; <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a> kapsamında.</li>
 </ul>
 <p>Bu nedenle verilerin yurt dışına aktarılır. Aktarım, hizmet sağlayıcılarla yapılan veri işleme sözleşmelerine ve sağlayıcıların AB standart sözleşme hükümlerine (GDPR Bölüm V) dayanır. Verilerin yalnızca hizmeti sunmak için gereken ölçüde ve şifreli bağlantıyla aktarılır. Kanunen zorunlu hâllerde yetkili makamlarla paylaşılabilir.</p>
 
@@ -113,7 +126,7 @@
 <p>Türkiye'de <a href="https://www.kvkk.gov.tr" rel="noopener">Kişisel Verileri Koruma Kurulu</a>'na, AB/AEA'da ise bulunduğun ülkenin veri koruma otoritesine şikâyette bulunabilirsin.</p>
 
 <h2 id="7">7. Çocukların gizliliği</h2>
-<p>Oyun her yaştan futbolsevere uygundur. Kimseden ad, telefon ya da iletişim bilgisi istemeyiz (e-posta yalnızca geri bildirimde isteğe bağlı). Sohbet, özel mesaj ve reklam yoktur; başka oyuncuların gördüğü tek içerik kulüp adı ve armadır — uygunsuz kelimelere karşı süzülür, bildirilebilir ve engellenebilir. 18 yaş altı olduğu bilinen ya da yaşı bilinmeyen oyunculara süreli veya kişiselleştirilmiş özel teklif gösterilmez; 13 yaş altına hiç özel teklif gösterilmez. Satın almalar Apple'ın Aile Paylaşımı ve <em>Satın Almak İçin Sor</em> özellikleriyle ebeveyn onayına bağlanabilir. Çocuğunla ilgili bir sorun olduğunu düşünüyorsan bize yaz, hemen ilgileniriz.</p>
+<p>Oyun her yaştan futbolsevere uygundur. Kimseden ad, telefon ya da iletişim bilgisi istemeyiz (e-posta yalnızca geri bildirimde isteğe bağlı). Sohbet, özel mesaj ve reklam yoktur; başka oyuncuların gördüğü tek içerik kulüp adı ve armadır — uygunsuz kelimelere karşı süzülür, bildirilebilir ve engellenebilir. 18 yaş altı olduğu bilinen ya da yaşı bilinmeyen oyunculara süreli veya kişiselleştirilmiş özel teklif gösterilmez; 13 yaş altına hiç özel teklif gösterilmez. Satın almalar Apple'ın Aile Paylaşımı ve <em>Satın Almak İçin Sor</em> özellikleriyle, Android'de Google Play ebeveyn denetimleri ve Family Link ile ebeveyn onayına bağlanabilir. Çocuğunla ilgili bir sorun olduğunu düşünüyorsan bize yaz, hemen ilgileniriz.</p>
 
 <h2 id="8">8. Güvenlik</h2>
 <p>Tüm bağlantılar şifrelidir (HTTPS/TLS). Sunucuda her oyuncu yalnızca kendi verisini ve arkadaşlarının herkese açık kulüp bilgisini okuyabilir; erişim veritabanı kurallarıyla (satır düzeyi güvenlik) sağlanır, hassas tablolara uygulamadan hiç erişilemez ve işlemler hız sınırına tabidir. Etkinlik Hakkı verilmeden önce satın alma Apple'a doğrulatılır. Cihazındaki veriler iOS'un uygulama yalıtımı ve şifrelemesiyle korunur.</p>
